@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-12",
+  "interest": {
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  "reach": null,
+  "adoption": {
+    "releaseAssetDownloads": 0,
+    "byRelease": {}
+  },
+  "engagement": {
+    "externalIssues": 0,
+    "externalPrs": 0,
+    "externalOpened7d": 0
+  },
+  "health": {
+    "daysSinceLastCommit": 1,
+    "daysSinceLastRelease": null,
+    "latestRelease": null,
+    "ciSuccessRate30": 1,
+    "openIssues": 0,
+    "openPrs": 0,
+    "openDependabotPrs": 0
+  }
+}
