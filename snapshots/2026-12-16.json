@@ -16,7 +16,7 @@
     "externalOpened7d": 0
   },
   "health": {
-    "daysSinceLastCommit": 5,
+    "daysSinceLastCommit": 6,
     "daysSinceLastRelease": null,
     "latestRelease": null,
     "ciSuccessRate30": 1,

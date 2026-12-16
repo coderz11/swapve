@@ -15,7 +15,7 @@
 | External issues | 0 |
 | External PRs | 0 |
 | External opened (7d) | 0 |
-| Days since last commit | 5 |
+| Days since last commit | 6 |
 | Days since last release | — |
 | CI success rate (last 30) | 1 |
 | Open Dependabot PRs | 0 |
