@@ -1,6 +1,6 @@
 # coderz11/swapve metrics
 
-2026-12-24 기준. 괄호는 7일 전 대비. 수집: `.github/workflows/metrics.yml` (main 브랜치)
+2026-12-25 기준. 괄호는 7일 전 대비. 수집: `.github/workflows/metrics.yml` (main 브랜치)
 
 | 지표 | 값 |
 |---|---|
@@ -15,7 +15,7 @@
 | External issues | 0 (+0) |
 | External PRs | 0 (+0) |
 | External opened (7d) | 0 (+0) |
-| Days since last commit | 14 (+7) |
+| Days since last commit | 15 (+7) |
 | Days since last release | — |
 | CI success rate (last 30) | 1 (+0) |
 | Open Dependabot PRs | 0 (+0) |
